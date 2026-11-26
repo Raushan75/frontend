@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+h1{
+    color: red;
+    background-color: aqua;
+    font-size: 100px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    text-align: center;
+    text-transform: capitalize;
+}
+/* div{
+    width: 100px;
+    height: 100px;
+    /* background-color: antiquewhite; */
+    /* background: linear-gradient(red, blue,green,pink);
+ } */
+div{
+    width: 50%;
+    height: 50%;
+    background: linear-gradient(red,blue,yellow);
+    border: color-mix(in hsl shorter hue, color percentage, color percentage);
+}
+p{
+    width: 40%;
+    height: 40%;
+    background-image: url(https://images.unsplash.com/photo-1795623164986-10e0f9240463?q=80&w=737&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+    background-size: contain;
+}
