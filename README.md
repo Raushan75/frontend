@@ -1,15 +1,18 @@
 # frontend
 
-My notes and practice files for learning frontend web development, starting with HTML.
+My notes and practice files for learning frontend web development: HTML first, now CSS.
 
 ## Project structure
 
 ```
 frontend/
 ├── README.md
-└── html/
-    ├── index.html   # HTML practice page covering common tags
-    └── text.md      # Notes
+├── html/
+│   ├── index.html   # HTML practice page covering common tags
+│   └── text.md      # Notes
+└── css/
+    ├── index.html   # Page used to practise CSS
+    └── style.css    # CSS practice styles
 ```
 
 ## What's covered so far
@@ -48,12 +51,31 @@ frontend/
 - Text, date, month, file, radio and checkbox inputs
 - Labels and a submit button
 
+### CSS basics
+- Linking a stylesheet with `<link rel="stylesheet">`
+- CSS reset with the universal selector `*` (`margin`, `padding`, `box-sizing: border-box`)
+- Element selectors and grouped selectors (`html, body`)
+- Comments: `/* ... */`
+
+### Text styling
+- `color`, `background-color`
+- `font-size`, `font-family`, `font-weight`, `font-style`
+- `text-align`, `text-transform`
+
+### Sizing
+- `width` and `height` in `px` and `%`
+
+### Backgrounds
+- Gradients: `linear-gradient()`
+- Images: `background-image: url(...)`
+- `background-size: contain`
+
 ## How to run
 
-No build step is needed. Open `html/index.html` in any web browser, or use an extension like VS Code's **Live Server** to reload the page automatically when you save.
+No build step is needed. Open `html/index.html` or `css/index.html` in any web browser, or use an extension like VS Code's **Live Server** to reload the page automatically when you save.
 
 ## Roadmap
 
 - [x] HTML
-- [ ] CSS
+- [ ] CSS (in progress)
 - [ ] JavaScript
