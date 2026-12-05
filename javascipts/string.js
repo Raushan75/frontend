@@ -1,0 +1,17 @@
+var a ="Hello , World!";
+console.log(a);
+console.log(a.length);
+console.log(a.toUpperCase());
+console.log(a.toLowerCase());
+console.log(a.charAt(0));
+console.log(a.indexOf("World"));
+console.log(a.lastIndexOf("o"));
+console.log(a.slice(0, 5));
+console.log(a.replace("World", "JavaScript"));
+console.log(a.split(","));
+console.log(a.trim());
+console.log(a.startsWith("Hello"));
+console.log(a.endsWith("World!"));
+console.log(a.includes("Hello"));
+console.log(a.repeat(3));
+console.log(a.concat(" How are you?"));
